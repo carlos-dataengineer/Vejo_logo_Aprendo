@@ -1,0 +1,26 @@
+{
+  "name": "vejo-logo-aprendo",
+  "version": "1.0.0",
+  "description": "Watch videos from YouTube, TikTok, Instagram and 1000+ sites, extract the techniques, get an approved plan, and build skills, plugins and apps, learning from every project.",
+  "author": { "name": "carlos-dataengineer" },
+  "homepage": "https://github.com/carlos-dataengineer/Vejo_logo_Aprendo",
+  "repository": "https://github.com/carlos-dataengineer/Vejo_logo_Aprendo",
+  "license": "MIT",
+  "keywords": ["agent-skills", "video", "youtube", "tiktok", "instagram", "learn-from-video", "self-improving"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Vejo_logo_Aprendo",
+    "shortDescription": "Paste video links, approve a plan, get a new skill or project.",
+    "longDescription": "Vejo_logo_Aprendo watches videos (frames + transcript) from any social network, extracts reusable techniques, proposes a topic-by-topic plan for your approval and then builds the project. A local learning memory ranks techniques by past results so every project gets better.",
+    "developerName": "carlos-dataengineer",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://github.com/carlos-dataengineer/Vejo_logo_Aprendo",
+    "defaultPrompt": [
+      "/aprender https://www.tiktok.com/@perfil transforme o método desses vídeos numa skill",
+      "/ver https://youtu.be/<id> resuma os passos mostrados",
+      "/evoluir relatorio"
+    ],
+    "brandColor": "#7C3AED"
+  }
+}

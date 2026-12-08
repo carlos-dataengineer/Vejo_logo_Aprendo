@@ -1,0 +1,10 @@
+{
+  "name": "vejo-logo-aprendo",
+  "version": "1.0.0",
+  "description": "O Claude assiste vídeos do YouTube, TikTok, Instagram e outros sites, entende a técnica mostrada, propõe um cronograma para você aprovar e cria skills, plugins e outros projetos. A cada projeto ele aprende um pouco mais.",
+  "author": { "name": "carlos-dataengineer" },
+  "homepage": "https://github.com/carlos-dataengineer/Vejo_logo_Aprendo",
+  "repository": "https://github.com/carlos-dataengineer/Vejo_logo_Aprendo",
+  "license": "MIT",
+  "keywords": ["claude-code", "claude-plugin", "agent-skills", "video-to-skill", "learn-from-video", "youtube", "tiktok", "instagram", "reels", "shorts", "yt-dlp", "ffmpeg", "whisper", "transcription", "multimodal", "self-improving", "machine-learning", "knowledge-extraction", "ai-agents", "no-code"]
+}

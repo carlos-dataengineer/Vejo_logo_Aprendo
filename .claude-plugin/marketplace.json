@@ -1,0 +1,17 @@
+{
+  "name": "vejo-logo-aprendo",
+  "metadata": {
+    "description": "Transforma vídeos de redes sociais em skills, plugins e projetos, com um cronograma que você aprova antes."
+  },
+  "owner": { "name": "carlos-dataengineer" },
+  "plugins": [
+    {
+      "name": "vejo-logo-aprendo",
+      "description": "/ver assiste vídeos de qualquer rede, /aprender transforma o aprendizado em projeto (com cronograma para aprovação), /evoluir guarda as técnicas e melhora a cada criação.",
+      "author": { "name": "carlos-dataengineer" },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/carlos-dataengineer/Vejo_logo_Aprendo"
+    }
+  ]
+}

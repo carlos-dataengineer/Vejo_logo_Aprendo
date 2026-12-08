@@ -1,0 +1,19 @@
+# Exclusões do instalador Agent Skills: o pacote público é só skills/.
+.git/
+.venv/
+__pycache__/
+*.pyc
+dist/
+.github/
+.claude-plugin/
+.codex-plugin/
+hooks/
+tools/
+tests/
+docs/
+assets/
+README.md
+README.en.md
+CHANGELOG.md
+AGENTS.md
+CLAUDE.md
