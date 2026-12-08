@@ -11,6 +11,7 @@ Um plugin para o Claude que assiste vídeos, aprende o método que aparece neles
 [![Redes](https://img.shields.io/badge/YouTube_·_TikTok_·_Instagram_·_+1000_sites-F472B6)](docs/plataformas.md)
 [![Python](https://img.shields.io/badge/python-3.10+-3776AB?logo=python&logoColor=white)](#)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Testes](https://github.com/carlos-dataengineer/Vejo_logo_Aprendo/actions/workflows/ci.yml/badge.svg)](https://github.com/carlos-dataengineer/Vejo_logo_Aprendo/actions)
 
 [Português](#por-que-eu-fiz-isso) · [English](README.en.md)
 
@@ -161,7 +162,7 @@ python skills/evoluir/scripts/memoria.py relatorio
 
 ## Organização: cada coisa na sua gaveta
 
-Eu tenho mania de pasta organizada, então coloquei isso como regra. O script `tools/check_gavetas.py` roda junto com os testes e reprova qualquer arquivo que esteja fora do lugar. Os projetos que o `/aprender` cria seguem a mesma estrutura.
+Eu tenho mania de pasta organizada, então coloquei isso como regra. O script `tools/check_gavetas.py` roda junto com os testes (aqui e no GitHub, a cada envio) e reprova qualquer arquivo que esteja fora do lugar. Os projetos que o `/aprender` cria seguem a mesma estrutura.
 
 ```text
 Vejo_logo_Aprendo/

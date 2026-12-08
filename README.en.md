@@ -81,7 +81,7 @@ npx skills add carlos-dataengineer/Vejo_logo_Aprendo -g
 
 ## Keeping things tidy
 
-Everything has its own folder, and `tools/check_gavetas.py` fails the tests if a file ends up in the wrong place. Projects created by `/aprender` follow the same layout.
+Everything has its own folder, and `tools/check_gavetas.py` fails the tests (locally and on GitHub) if a file ends up in the wrong place. Projects created by `/aprender` follow the same layout.
 
 ## Credits
 
